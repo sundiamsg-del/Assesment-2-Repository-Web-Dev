@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile Legends</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="brand">
+    <img src="logo.png" alt="ML Logo">
+    <h1 class="logo">Mobile Legends</h1>
+  </div>
+
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="heroes.html">Heroes</a></li>
+    <li><a href="Esports.html">Esports</a></li>
+    <li><a href="rank.html">Ranks</a></li>
+    <li><a href="news.html">News</a></li>
+  </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-content">
+    <h2>Mobile Legends</h2>
+
+    <p>
+      Explore heroes, builds, strategies,
+      and the latest updates to improve your gameplay.
+    </p>
+
+    <!-- BUTTONS -->
+    <div class="buttons">
+      <a class="btn play" href="https://m.mobilelegends.com/" target="_blank">
+        Official Website
+      </a>
+
+      <a class="btn outline" href="https://m.mobilelegends.com/en/download" target="_blank">
+        Download Game
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- MATCH PREVIEW -->
+<section class="preview-section">
+  <div class="preview-text">
+    <span class="preview-tag">LIVE MATCH PREVIEW</span>
+
+    <h2>Watch Mobile Legends In Action</h2>
+
+    <p>
+      Experience real Mobile Legends gameplay,
+      intense clashes, lord fights, savage moments,
+      and epic team battles directly on the homepage.
+    </p>
+
+    <button class="watch-btn" onclick="openMlVideo()">
+      Watch Full Match
+    </button>
+  </div>
+
+  <!-- VIDEO -->
+  <div class="preview-video">
+    <video id="gameVideo" muted loop playsinline>
+      <source src="gameVideo.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<!-- POPUP VIDEO PANEL -->
+<div class="ml-video-panel" id="mlVideoPanel">
+
+  <!-- CLOSE BUTTON -->
+  <div class="close-btn" onclick="closeMlVideo()">✕</div>
+
+  <video id="mlVideo" controls>
+    <source src="gameVideo.mp4" type="video/mp4">
+  </video>
+</div>
+
+<!-- WHY PLAY MLBB -->
+<section class="why-mlbb">
+
+  <!-- SECTION TITLE -->
+  <div class="why-title">
+    <span>WHY MOBILE LEGENDS</span>
+
+    <h2>Ahead of the game</h2>
+
+    <p>
+      Mobile Legends combines fast-paced gameplay,
+      teamwork, strategy, and exciting heroes into one competitive experience.
+    </p>
+  </div>
+
+  <!-- CARDS -->
+  <div class="why-grid">
+
+    <div class="why-card large">
+      <div class="icon">⚔</div>
+
+      <h3>Fast Competitive Matches</h3>
+
+      <p>
+        Experience intense 5v5 battles with quick matches,
+        smooth gameplay, and nonstop action every game.
+      </p>
+    </div>
+
+    <div class="why-card">
+      <div class="icon">🛡</div>
+
+      <h3>Unique Heroes</h3>
+
+      <p>
+        Choose from assassins, tanks, mages,
+        supports, and marksmen with unique abilities.
+      </p>
+    </div>
+
+    <div class="why-card">
+      <div class="icon">🏆</div>
+
+      <h3>Ranked Climbing</h3>
+      <p>
+        Push your rank from Warrior to Mythic
+        and prove your skills against other players.
+      </p>
+    </div>
+
+    <div class="why-card">
+      <div class="icon">🎮</div>
+      <h3>Free To Play</h3>
+      <p>
+        Enjoy the complete gameplay experience for free
+        with regular events and rewards.
+      </p>
+    </div>
+    <div class="why-card wide">
+      <div class="icon">🌎</div>
+
+      <h3>Massive Global Community</h3>
+      <p>
+        Join millions of players worldwide,
+        compete in events, and enjoy one of the biggest mobile esports scenes.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- GAME GUIDE -->
+<section class="play-guide">
+
+  <!-- HEADER -->
+  <div class="guide-header">
+    <span>GAME BASICS</span>
+    <h2>How Do You Play?</h2>
+    <p>
+      Learn the main Mobile Legends game modes and the battleground where every match happens.
+    </p>
+  </div>
+
+  <div class="guide-content">
+
+    <!-- GAME MODES -->
+    <div class="mode-box">
+      <h3>Game Modes</h3>
+      <div class="mode-card">
+        <span>01</span>
+        <div>
+          <h4>Classic</h4>
+
+          <p>
+            Practice heroes and enjoy normal 5v5 matches
+            without worrying about rank points.
+          </p>
+        </div>
+      </div>
+
+      <!-- FEATURED MODE -->
+      <div class="mode-card featured">
+        <span>02</span>
+
+        <div>
+          <h4>Ranked</h4>
+
+          <p>
+            Climb divisions, improve your skills,
+            and compete against stronger players.
+          </p>
+        </div>
+      </div>
+
+      <div class="mode-card">
+        <span>03</span>
+
+        <div>
+          <h4>Brawl</h4>
+
+          <p>
+            Fast and chaotic matches on a single lane
+            with random heroes and quick fights.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAP GUIDE -->
+    <div class="map-box">
+
+      <h3>The Land of Dawn</h3>
+
+      <div class="map-card">
+        <h4>3 Lanes</h4>
+
+        <p>
+          Gold lane, EXP lane, and Mid lane
+          create different roles and strategies.
+        </p>
+      </div>
+
+      <div class="map-card">
+        <h4>Jungle Objectives</h4>
+
+        <p>
+          Secure buffs, Turtle, and Lord
+          to gain advantages for your team.
+        </p>
+      </div>
+
+      <div class="map-card">
+        <h4>Team Strategy</h4>
+        <p>
+          Push turrets, rotate with teammates,
+          and destroy the enemy base to win.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+  <h2>Mobile Legends</h2>
+
+  <p>
+    Your simple guide for Mobile Legends heroes,
+    strategies, and updates.
+  </p>
+
+  <!-- SOCIAL LINKS -->
+  <div class="socials">
+    <a href="https://discord.com/invite/mobilelegendsbangbang" target="_blank">🎮</a>
+    <a href="https://www.instagram.com/mobilelegendsgame/" target="_blank">📷</a>
+    <a href="https://www.youtube.com/@mobilelegends5v5moba" target="_blank">▶</a>
+    <a href="https://www.facebook.com/MobileLegendsOnlinePH/" target="_blank">f</a>
+    <a href="https://x.com/MobileLegendsOL" target="_blank">X</a>
+  </div>
+
+  <p class="copyright">
+    © 2026 Mobile Legends Hub | MLBB
+  </p>
+
+</footer>
+
+<script>
+
+// GET VIDEO ELEMENT
+const video=document.getElementById("gameVideo");
+
+// PLAY VIDEO WHEN VISIBLE
+function playVideoOnScroll(){
+  const rect=video.getBoundingClientRect();
+  const isVisible=
+    rect.top<window.innerHeight &&
+    rect.bottom>0;
+
+  if(isVisible){
+    video.play();
+  }else{
+    video.pause();
+  }
+}
+
+// CHECK VIDEO ON SCROLL
+window.addEventListener("scroll",playVideoOnScroll);
+
+// CHECK VIDEO ON PAGE LOAD
+window.addEventListener("load",playVideoOnScroll);
+
+// OPEN VIDEO PANEL
+function openMlVideo(){
+  const panel=document.getElementById("mlVideoPanel");
+  const video=document.getElementById("mlVideo");
+  panel.classList.add("active");
+  setTimeout(()=>{
+    video.play();
+  },300);
+}
+
+// CLOSE VIDEO PANEL
+function closeMlVideo(){
+  const panel=document.getElementById("mlVideoPanel");
+  const video=document.getElementById("mlVideo");
+  panel.classList.remove("active");
+  video.pause();
+  video.currentTime=0;
+}
+
+</script>
+
+</body>
+</html>

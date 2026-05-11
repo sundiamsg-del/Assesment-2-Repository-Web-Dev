@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <!-- CHARACTER ENCODING -->
+  <meta charset="UTF-8">
+
+  <!-- RESPONSIVE WEBSITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- PAGE TITLE -->
+  <title>MLBB News</title>
+
+  <!-- EXTERNAL CSS -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+  <!-- WEBSITE BRAND -->
+  <div class="brand">
+
+    <!-- WEBSITE LOGO -->
+    <img src="logo.png" alt="ML Logo">
+
+    <!-- WEBSITE NAME -->
+    <h1 class="logo">Mobile Legends</h1>
+
+  </div>
+
+  <!-- NAVIGATION LINKS -->
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="heroes.html">Heroes</a></li>
+    <li><a href="Esports.html">Esports</a></li>
+    <li><a href="rank.html">Ranks</a></li>
+    <li><a href="news.html">News</a></li>
+  </ul>
+
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="news-hero">
+
+  <!-- HERO TEXT -->
+  <div class="news-title">
+
+    <!-- SMALL TITLE -->
+    <p>LATEST MLBB UPDATES</p>
+
+    <!-- MAIN TITLE -->
+    <h1>NEWS & EVENTS</h1>
+
+    <!-- DESCRIPTION -->
+    <span>
+      Stay updated with the newest patch notes,
+      skins, and MLBB trailers.
+    </span>
+
+  </div>
+
+</section>
+
+<!-- ================= PATCH NOTES SECTION ================= -->
+
+<section class="patch-section">
+
+  <!-- SECTION HEADER -->
+  <div class="section-heading">
+
+    <p>GAME UPDATES</p>
+    <h1>PATCH NOTES</h1>
+
+  </div>
+
+  <!-- PATCH CARDS -->
+  <div class="patch-grid">
+
+    <!-- PATCH CARD -->
+    <div class="patch-card">
+
+      <!-- PATCH VERSION -->
+      <span>PATCH 1.9.32</span>
+
+      <!-- PATCH TITLE -->
+      <h2>Fanny Nerf</h2>
+
+      <!-- PATCH DESCRIPTION -->
+      <p>
+        Reduced energy regeneration and slightly lowered cable damage.
+      </p>
+
+    </div>
+
+    <!-- PATCH CARD -->
+    <div class="patch-card">
+
+      <!-- PATCH VERSION -->
+      <span>PATCH 1.9.32</span>
+
+      <!-- PATCH TITLE -->
+      <h2>Zhuxin Buff</h2>
+
+      <!-- PATCH DESCRIPTION -->
+      <p>
+        Improved skill cooldowns and increased poke damage in early game.
+      </p>
+
+    </div>
+
+    <!-- PATCH CARD -->
+    <div class="patch-card">
+
+      <!-- PATCH VERSION -->
+      <span>PATCH 1.9.32</span>
+      <!-- PATCH TITLE -->
+      <h2>Tank Meta Changes</h2>
+      <!-- PATCH DESCRIPTION -->
+      <p>
+        Defensive items adjusted to balance sustain and durability.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= NEW SKINS SECTION ================= -->
+
+<section class="skins-section">
+
+  <!-- SECTION HEADER -->
+  <div class="section-heading">
+    <p>NEW COSMETICS</p>
+    <h1>NEW SKINS</h1>
+
+  </div>
+
+  <!-- SKINS GRID -->
+  <div class="skins-grid">
+
+    <!-- SKIN CARD -->
+    <div class="skin-card">
+
+      <!-- SKIN IMAGE -->
+      <img src="https://img2.tapimg.net/post/images/FuS6du8rwHgWNAtvBgD1k8GnAT20.jpg?imageMogr2/thumbnail/720x9999%3E/quality/80/format/jpg/interlace/1/strip/meta-keep-list/VXNlckNvbW1lbnQ%3D/ignore-error/1&t=1" alt="Skin">
+
+      <!-- SKIN INFO -->
+      <div class="skin-info">
+        <h2>Collector Skin</h2>
+        <p>
+          Exclusive high-tier cosmetic with unique effects.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- SKIN CARD -->
+    <div class="skin-card">
+
+      <!-- SKIN IMAGE -->
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgg9A6VU2cTCw-bxFjqAdOm5raPjQswJgLWw&s" alt="Skin">
+      <!-- SKIN INFO -->
+      <div class="skin-info">
+        <h2>Legend Skin</h2>
+        <p>
+          Premium animated skin with custom visuals and voice lines.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- SKIN CARD -->
+    <div class="skin-card">
+
+      <!-- SKIN IMAGE -->
+      <img src="https://i.pinimg.com/736x/00/6d/71/006d713ec96fa404ca11622dac2cd9e7.jpg" alt="Skin">
+      <!-- SKIN INFO -->
+      <div class="skin-info">
+        <h2>Collaboration Skin</h2>
+        <p>
+          Limited time battle effects and redesigned skill animations.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= TRAILER SECTION ================= -->
+
+<section class="trailer-section">
+
+  <!-- TEXT SIDE -->
+  <div class="trailer-text">
+
+    <!-- SMALL TITLE -->
+    <span>OFFICIAL MLBB TRAILER</span>
+
+    <!-- MAIN TITLE -->
+    <h1>WATCH THE LATEST MLBB COLLABORATION</h1>
+
+    <!-- DESCRIPTION -->
+    <p>
+      Experience the newest MLBB cinematic trailer
+      featuring upcoming skins and major updates.
+    </p>
+
+    <!-- WATCH BUTTON -->
+    <button onclick="openNewsVideo()" class="trailer-btn">
+      ▶ WATCH TRAILER
+    </button>
+
+  </div>
+
+  <!-- VIDEO PREVIEW -->
+  <div class="trailer-preview">
+
+    <!-- PREVIEW VIDEO -->
+    <video id="newsPreview" muted loop>
+      <source src="news-trailer.mp4" type="video/mp4">
+    </video>
+  </div>
+
+</section>
+
+<!-- ================= VIDEO POPUP PANEL ================= -->
+
+<div id="newsVideoPanel" class="news-video-panel">
+
+  <!-- CLOSE BUTTON -->
+  <button onclick="closeNewsVideo()" class="news-close">
+    × Close
+  </button>
+
+  <!-- MAIN VIDEO -->
+  <video id="newsVideo" controls>
+    <source src="news-trailer.mp4" type="video/mp4">
+  </video>
+</div>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+  <!-- FOOTER TITLE -->
+  <h2>Mobile Legends</h2>
+
+  <!-- FOOTER DESCRIPTION -->
+  <p>
+    Your simple guide for Mobile Legends heroes,
+    strategies, and updates.
+  </p>
+
+  <!-- SOCIAL MEDIA LINKS -->
+  <div class="socials">
+
+    <!-- DISCORD -->
+    <a href="https://discord.com/invite/mobilelegendsbangbang" target="_blank">🎮</a>
+    <!-- INSTAGRAM -->
+    <a href="https://www.instagram.com/mobilelegendsgame/" target="_blank">📷</a>
+    <!-- YOUTUBE -->
+    <a href="https://www.youtube.com/@mobilelegends5v5moba" target="_blank">▶</a>
+    <!-- FACEBOOK -->
+    <a href="https://www.facebook.com/MobileLegendsOnlinePH/" target="_blank">f</a>
+    <!-- X / TWITTER -->
+    <a href="https://x.com/MobileLegendsOL" target="_blank">X</a>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <p class="copyright">
+    © 2026 Mobile Legends Hub | MLBB
+  </p>
+
+</footer>
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+  // GET PREVIEW VIDEO
+  const newsPreview = document.getElementById("newsPreview");
+
+  // PLAY VIDEO WHEN VISIBLE ON SCREEN
+  function playNewsPreviewOnScroll(){
+
+    // GET VIDEO POSITION
+    const rect = newsPreview.getBoundingClientRect();
+
+    // CHECK IF VIDEO IS VISIBLE
+    const isVisible =
+    rect.top < window.innerHeight &&
+    rect.bottom > 0;
+
+    // PLAY VIDEO
+    if(isVisible){
+      newsPreview.play();
+    }
+
+    // PAUSE VIDEO
+    else{
+      newsPreview.pause();
+    }
+
+  }
+
+  // CHECK VIDEO ON SCROLL
+  window.addEventListener("scroll", playNewsPreviewOnScroll);
+
+  // CHECK VIDEO ON PAGE LOAD
+  window.addEventListener("load", playNewsPreviewOnScroll);
+  // OPEN VIDEO PANEL
+  function openNewsVideo(){
+    // GET VIDEO PANEL
+    const panel =
+    document.getElementById("newsVideoPanel");
+
+    // GET VIDEO
+    const video =
+    document.getElementById("newsVideo");
+
+    // SHOW PANEL
+    panel.classList.add("active");
+
+    // PLAY VIDEO
+    setTimeout(() => {
+      video.play();
+    },300);
+
+  }
+
+  // CLOSE VIDEO PANEL
+  function closeNewsVideo(){
+    // GET VIDEO PANEL
+    const panel =
+    document.getElementById("newsVideoPanel");
+
+    // GET VIDEO
+    const video =
+    document.getElementById("newsVideo");
+
+    // HIDE PANEL
+    panel.classList.remove("active");
+
+    // PAUSE VIDEO
+    video.pause();
+
+    // RESET VIDEO TIME
+    video.currentTime = 0;
+
+  }
+
+</script>
+
+</body>
+</html>
